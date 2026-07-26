@@ -46,7 +46,7 @@
     "vite-tsconfig-paths": "^5.1.4"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^1.32.2",
+    "@cloudflare/vite-plugin": "^1.47.0",
     "@cloudflare/workers-types": "^4.20260415.1",
     "@shopify/api-codegen-preset": "^1.2.0",
     "@shopify/polaris-types": "1.0.1",
@@ -68,7 +68,7 @@
     "prisma": "^6.19.3",
     "typescript": "^5.9.3",
     "vite": "^6.3.6",
-    "wrangler": "^4.82.2"
+    "wrangler": "^4.114.0"
   },
   "workspaces": [
     "extensions/*"
