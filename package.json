@@ -30,8 +30,8 @@
   "dependencies": {
     "@prisma/adapter-d1": "^7.7.0",
     "@prisma/client": "^6.16.3",
-    "@react-router/dev": "^7.12.0",
-    "@react-router/fs-routes": "^7.12.0",
+    "@react-router/dev": "^8.1.0",
+    "@react-router/fs-routes": "^8.1.0",
     "@react-router/node": "^7.12.0",
     "@react-router/serve": "^7.12.0",
     "@shopify/app-bridge-react": "^4.2.4",
@@ -67,7 +67,7 @@
     "prettier": "^3.6.2",
     "prisma": "^6.19.3",
     "typescript": "^5.9.3",
-    "vite": "^6.3.6",
+    "vite": "^8.1.1",
     "wrangler": "^4.82.2"
   },
   "workspaces": [
